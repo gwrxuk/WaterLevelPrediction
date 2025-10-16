@@ -1,0 +1,19 @@
+# Build artifacts
+*.o
+water_level_predictor
+
+# Generated files
+trained_model.csv
+plot_data.csv
+*.png
+
+# Editor files
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
